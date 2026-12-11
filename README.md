@@ -2,7 +2,7 @@
 
 Size dual-battery isolators, wire gauges and dual fuses for 12V and 24V systems using SAE J1127 and ABYC E-11 voltage-drop and ampacity rules.
 
-Free tool: https://theyieldgrid.com/dual-battery-isolator-calculator/
+Free tool: [The Yield Grid](https://theyieldgrid.com/dual-battery-isolator-calculator/)
 
 ## 1. 120 A alternator, 15 ft run, dedicated cable
 
@@ -26,6 +26,4 @@ Result: 140 A isolator, 4 AWG wire, 125 A dual fuses, 0.35 V drop (2.95%).
 
 ## Try it
 
-Run your own alternator, distance and routing through the calculator for the exact figure:
-
-https://theyieldgrid.com/dual-battery-isolator-calculator/
+Run your own alternator, distance and routing through the calculator for the exact figure.
